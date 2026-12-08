@@ -1,0 +1,6 @@
+Daily Solana Research Formula (06:00 UTC; rerun 12:00/18:00 if 24h move >8%):
+1) Pull CoinGecko+Birdeye price/volume, Helius RPC txs/wallets/new tokens, Santiment social, Dune TVL, Jupiter funding.
+2) Score: price ±5%, volume z>2, funding |x|>0.05%, launches >50/day, whale txs >$1M.
+3) Filter: need 2+ signals vs 7d baseline; drop single-source spikes, feeds stale >15m.
+4) Alert Telegram/Discord P1/P2; dedup symbol+signal, 4h cooldown, digest 20:00 UTC.
+5) Ops: retry 3x backoff, cache Helius/Birdeye, cap 500 req/h, log gaps; on failure page once, degrade to price-only, never silent.
